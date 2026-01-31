@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 치매의료기술연구개발사업 연구계획서 (v2 - 현물포함)</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2c5282;
+            --accent: #3182ce;
+            --light: #ebf8ff;
+            --text: #2d3748;
+            --border: #e2e8f0;
+            --highlight: #fef3c7;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.8;
+            color: var(--text);
+            background: #f7fafc;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        header .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .version-badge {
+            display: inline-block;
+            background: #48bb78;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 15px;
+        }
+        
+        .meta-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .meta-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            border-left: 4px solid var(--accent);
+        }
+        
+        .meta-card.highlight {
+            border-left-color: #48bb78;
+            background: linear-gradient(135deg, #f0fff4, white);
+        }
+        
+        .meta-card h3 {
+            color: var(--secondary);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+        
+        .meta-card p {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .meta-card .sub {
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: #718096;
+        }
+        
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+        }
+        
+        section h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--light);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        section h2::before {
+            content: '';
+            width: 5px;
+            height: 28px;
+            background: var(--accent);
+            border-radius: 3px;
+        }
+        
+        h3 {
+            color: var(--secondary);
+            font-size: 1.15rem;
+            margin: 25px 0 15px 0;
+        }
+        
+        h4 {
+            color: var(--text);
+            font-size: 1rem;
+            margin: 20px 0 10px 0;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 25px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+        
+        th, td {
+            border: 1px solid var(--border);
+            padding: 12px 15px;
+            text-align: left;
+        }
+        
+        th {
+            background: var(--light);
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .budget-table td {
+            text-align: right;
+        }
+        
+        .budget-table td:first-child {
+            text-align: left;
+        }
+        
+        .budget-table tr.total-row {
+            background: var(--light);
+            font-weight: bold;
+        }
+        
+        .budget-table tr.inkind-row {
+            background: #f0fff4;
+        }
+        
+        .budget-table tr.grand-total {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            font-weight: bold;
+        }
+        
+        .highlight-box {
+            background: var(--highlight);
+            border-left: 4px solid #d69e2e;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        
+        .team-table td {
+            vertical-align: top;
+        }
+        
+        .team-table .inkind {
+            color: #38a169;
+            font-weight: 500;
+        }
+        
+        .note {
+            font-size: 0.9rem;
+            color: #718096;
+            font-style: italic;
+        }
+        
+        @media print {
+            body { background: white; }
+            .container { max-width: 100%; }
+            section { box-shadow: none; border: 1px solid #ddd; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>LLM 기반 치매 인과관계 추출 및<br>신규 기전 발굴 연구</h1>
+            <p class="subtitle">2026년도 치매의료기술연구개발사업 「차세대 치매 연구 및 기술개발」</p>
+            <span class="version-badge">v2.0 - 현물 포함 예산</span>
+        </div>
+    </header>
+    
+    <div class="container">
+        <!-- 과제 메타 정보 -->
+        <div class="meta-info">
+            <div class="meta-card">
+                <h3>주관기관</h3>
+                <p>차의과학대학교</p>
+            </div>
+            <div class="meta-card">
+                <h3>연구책임자</h3>
+                <p>문지숙 교수</p>
+            </div>
+            <div class="meta-card">
+                <h3>연구기간</h3>
+                <p>3년 (36개월)</p>
+                <p class="sub">2026.4 ~ 2028.12</p>
+            </div>
+            <div class="meta-card highlight">
+                <h3>총 연구비</h3>
+                <p>13.75억원</p>
+                <p class="sub">현금 8.25억 + 현물 5.5억</p>
+            </div>
+            <div class="meta-card">
+                <h3>TRL</h3>
+                <p>TRL 2 → 3</p>
+            </div>
+        </div>
+        
+        <!-- 예산 변경 요약 -->
+        <div class="highlight-box">
+            <h4 style="margin-top: 0; color: #92400e;">📌 예산 구조 변경 사항 (v2.0)</h4>
+            <ul style="margin-bottom: 0;">
+                <li><strong>교수 현물인건비 추가:</strong> 9명 × 연간 1,667만원 × 3년 = 4.5억원</li>
+                <li><strong>서버/LLM API 현물:</strong> 연간 3,333만원 × 3년 = 1억원</li>
+                <li><strong>연구수당 확보:</strong> 인건비 총액 8.46억의 20% = 1.69억 한도 → 9명 × 1,000만원 = 9,000만원 지급</li>
+                <li><strong>총 연구비:</strong> 8.25억(현금) + 5.5억(현물) = <strong>13.75억원</strong></li>
+            </ul>
+        </div>
+        
+        <!-- 6. 연구개발비 (핵심 섹션) -->
+        <section id="budget">
+            <h2>연구개발비 사용에 관한 계획</h2>
+            
+            <h3>1. 연구개발비 지원·부담 계획 총괄표</h3>
+            <table class="budget-table">
+                <thead>
+                    <tr>
+                        <th style="width: 35%;">구분</th>
+                        <th>1차년도<br>(9개월)</th>
+                        <th>2차년도<br>(12개월)</th>
+                        <th>3차년도<br>(12개월)</th>
+                        <th>합계</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- 정부지원 현금 -->
+                    <tr class="total-row">
+                        <td><strong>정부지원연구개발비 (현금)</strong></td>
+                        <td><strong>225,000</strong></td>
+                        <td><strong>300,000</strong></td>
+                        <td><strong>300,000</strong></td>
+                        <td><strong>825,000</strong></td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;&nbsp;학생인건비</td>
+                        <td>108,000</td>
+                        <td>144,000</td>
+                        <td>144,000</td>
+                        <td>396,000</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;&nbsp;연구활동비</td>
+                        <td>37,500</td>
+                        <td>57,500</td>
+                        <td>57,500</td>
+                        <td>152,500</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;&nbsp;연구수당</td>
+                        <td>22,500</td>
+                        <td>30,000</td>
+                        <td>37,500</td>
+                        <td>90,000</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;&nbsp;간접비 (연구실안전관리비 포함)</td>
+                        <td>57,000</td>
+                        <td>68,500</td>
+                        <td>61,000</td>
+                        <td>186,500</td>
+                    </tr>
+                    
+                    <!-- 기관부담 현물 -->
+                    <tr class="total-row inkind-row">
+                        <td><strong>기관부담연구개발비 (현물)</strong></td>
+                        <td><strong>137,500</strong></td>
+                        <td><strong>206,250</strong></td>
+                        <td><strong>206,250</strong></td>
+                        <td><strong>550,000</strong></td>
+                    </tr>
+                    <tr class="inkind-row">
+                        <td>&nbsp;&nbsp;&nbsp;교수 현물인건비 (미지급인건비)</td>
+                        <td>112,500</td>
+                        <td>168,750</td>
+                        <td>168,750</td>
+                        <td>450,000</td>
+                    </tr>
+                    <tr class="inkind-row">
+                        <td>&nbsp;&nbsp;&nbsp;연구장비 사용료 (서버/LLM API)</td>
+                        <td>25,000</td>
+                        <td>37,500</td>
+                        <td>37,500</td>
+                        <td>100,000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr class="grand-total">
+                        <td>총 연구개발비</td>
+                        <td>362,500</td>
+                        <td>506,250</td>
+                        <td>506,250</td>
+                        <td>1,375,000</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <p style="text-align: right; font-size: 0.9rem; color: #666;">(단위: 천원)</p>
+            
+            <h3>2. 교수 현물인건비 (미지급인건비) 상세</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>성명</th>
+                        <th>소속</th>
+                        <th>역할</th>
+                        <th>연간 계상액<br>(천원)</th>
+                        <th>계상률<br>(%)</th>
+                        <th>3년 총액<br>(천원)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>문지숙</strong></td>
+                        <td>의학과</td>
+                        <td>연구책임자 (PI)</td>
+                        <td>20,000</td>
+                        <td>20%</td>
+                        <td>60,000</td>
+                    </tr>
+                    <tr>
+                        <td>한현욱</td>
+                        <td>의생명정보학과</td>
+                        <td>LLM 파이프라인 설계</td>
+                        <td>18,000</td>
+                        <td>18%</td>
+                        <td>54,000</td>
+                    </tr>
+                    <tr>
+                        <td>조백환</td>
+                        <td>AI헬스케어학과</td>
+                        <td>GNN 모델 개발</td>
+                        <td>18,000</td>
+                        <td>18%</td>
+                        <td>54,000</td>
+                    </tr>
+                    <tr>
+                        <td>박대근</td>
+                        <td>의료정보학과</td>
+                        <td>온톨로지 설계</td>
+                        <td>16,000</td>
+                        <td>16%</td>
+                        <td>48,000</td>
+                    </tr>
+                    <tr>
+                        <td>정경인</td>
+                        <td>AI의료데이터학과</td>
+                        <td>약물-질병 관계 검증</td>
+                        <td>16,000</td>
+                        <td>16%</td>
+                        <td>48,000</td>
+                    </tr>
+                    <tr>
+                        <td>정석률</td>
+                        <td>스포츠의과학과</td>
+                        <td>운동 중재 DTx 설계</td>
+                        <td>16,000</td>
+                        <td>16%</td>
+                        <td>48,000</td>
+                    </tr>
+                    <tr>
+                        <td>김하나</td>
+                        <td>임상상담심리학과</td>
+                        <td>심리 중재 DTx 설계</td>
+                        <td>16,000</td>
+                        <td>16%</td>
+                        <td>48,000</td>
+                    </tr>
+                    <tr>
+                        <td>박윤미</td>
+                        <td>미술치료학과</td>
+                        <td>예술치료 DTx 설계</td>
+                        <td>15,000</td>
+                        <td>15%</td>
+                        <td>45,000</td>
+                    </tr>
+                    <tr>
+                        <td>장정헌</td>
+                        <td>의료PR미디어학과</td>
+                        <td>DTx 커뮤니케이션</td>
+                        <td>15,000</td>
+                        <td>15%</td>
+                        <td>45,000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr style="background: #f0fff4; font-weight: bold;">
+                        <td colspan="3">합계 (9명)</td>
+                        <td>150,000</td>
+                        <td>-</td>
+                        <td>450,000</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <p class="note">※ 계상률 = 연간 현물인건비 / 연봉 (추정 연봉 1억원 기준)</p>
+            
+            <h3>3. 연구수당 산출 근거</h3>
+            <div class="highlight-box" style="background: #f0fff4; border-left-color: #38a169;">
+                <table style="margin: 0;">
+                    <tr>
+                        <td style="width: 50%;"><strong>인건비 총액 (연구수당 산출 기준)</strong></td>
+                        <td style="text-align: right;">846,000천원</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;&nbsp;- 학생인건비 (현금)</td>
+                        <td style="text-align: right;">396,000천원</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;&nbsp;- 교수 현물인건비</td>
+                        <td style="text-align: right;">450,000천원</td>
+                    </tr>
+                    <tr style="border-top: 2px solid #38a169;">
+                        <td><strong>연구수당 한도 (인건비의 20%)</strong></td>
+                        <td style="text-align: right;"><strong>169,200천원</strong></td>
+                    </tr>
+                    <tr>
+                        <td><strong>실제 연구수당 계상액</strong></td>
+                        <td style="text-align: right;"><strong>90,000천원</strong></td>
+                    </tr>
+                    <tr style="background: #d4edda;">
+                        <td><strong>1인당 연구수당 (9명)</strong></td>
+                        <td style="text-align: right;"><strong>10,000천원 (3년 총액)</strong></td>
+                    </tr>
+                </table>
+            </div>
+            
+            <h3>4. 서버 및 LLM API 현물 상세</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>항목</th>
+                        <th>세부 내역</th>
+                        <th>연간 비용<br>(천원)</th>
+                        <th>3년 총액<br>(천원)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2"><strong>LLM API</strong></td>
+                        <td>Claude API (Anthropic)</td>
+                        <td>12,000</td>
+                        <td>36,000</td>
+                    </tr>
+                    <tr>
+                        <td>GPT-4 API (OpenAI)</td>
+                        <td>8,000</td>
+                        <td>24,000</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2"><strong>컴퓨팅 인프라</strong></td>
+                        <td>GPU 서버 사용료 (교내)</td>
+                        <td>8,000</td>
+                        <td>24,000</td>
+                    </tr>
+                    <tr>
+                        <td>클라우드 컴퓨팅 (AWS/GCP)</td>
+                        <td>5,333</td>
+                        <td>16,000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr style="background: #f0fff4; font-weight: bold;">
+                        <td colspan="2">합계</td>
+                        <td>33,333</td>
+                        <td>100,000</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <p class="note">※ 기관 자체 서버 및 라이선스 활용, 연구비 외 기관 지원으로 현물 계상</p>
+            
+            <h3>5. 주요 비목별 사용 계획</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 20%;">비목</th>
+                        <th>주요 사용 내역</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>학생인건비<br>(현금)</strong></td>
+                        <td>
+                            • 박사과정 2명: 월 200만원 × 33개월 = 1.32억<br>
+                            • 석사과정 3명: 월 150만원 × 33개월 = 1.485억<br>
+                            • 연구보조원 1명: 월 170만원 × 33개월 = 0.561억<br>
+                            • 4대보험, 퇴직급여 등 법정부담금 포함
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>교수인건비<br>(현물)</strong></td>
+                        <td>
+                            • 참여교수 9명의 미지급인건비<br>
+                            • 계상률 15~20% (연봉 기준)<br>
+                            • 연구수당 산출 기준으로 활용
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>연구활동비<br>(현금)</strong></td>
+                        <td>
+                            • 논문 게재료 및 학술대회 참가: 3,000만원<br>
+                            • 전문가 자문료 (델파이 조사): 2,000만원<br>
+                            • 연구재료비 (실험, 소프트웨어): 5,000만원<br>
+                            • DTx 프로토타입 개발비: 5,250만원
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>연구장비<br>(현물)</strong></td>
+                        <td>
+                            • LLM API 사용료 (Claude/GPT-4): 6,000만원<br>
+                            • GPU 서버 및 클라우드 컴퓨팅: 4,000만원<br>
+                            • 기관 자체 인프라 활용
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>연구수당<br>(현금)</strong></td>
+                        <td>
+                            • 참여연구자 9명 × 1,000만원 = 9,000만원<br>
+                            • 인건비 총액의 10.6% (한도 20% 이내)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>간접비<br>(현금)</strong></td>
+                        <td>
+                            • 기관 간접비: 17,150만원<br>
+                            • 연구실안전관리비: 1,500만원 (인건비의 1% 이상)<br>
+                            • 총 18,650만원
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- 5. 연구팀 구성 -->
+        <section id="team">
+            <h2>연구수행 역량</h2>
+            
+            <h3>연구책임자 (PI): 문지숙 교수</h3>
+            <table>
+                <tr>
+                    <th style="width: 150px;">소속</th>
+                    <td>차의과학대학교 의학과</td>
+                </tr>
+                <tr>
+                    <th>전문분야</th>
+                    <td>신경과학, 치매 바이오마커, 분자기전 연구</td>
+                </tr>
+                <tr>
+                    <th>대표 연구실적</th>
+                    <td>
+                        • Science Advances (2025): 알츠하이머병 신규 혈액 바이오마커 APLP1 발굴<br>
+                        • 치매 발병 기전 연구 및 조기진단 마커 개발 다수 SCI 논문
+                    </td>
+                </tr>
+                <tr>
+                    <th>현물인건비</th>
+                    <td class="inkind">연간 2,000만원 (계상률 20%) → 3년 6,000만원</td>
+                </tr>
+            </table>
+            
+            <h3>공동연구진 (8명)</h3>
+            <table class="team-table">
+                <thead>
+                    <tr>
+                        <th>성명</th>
+                        <th>소속</th>
+                        <th>전문분야</th>
+                        <th>역할</th>
+                        <th>현물인건비<br>(3년)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>한현욱</td>
+                        <td>의생명정보학과</td>
+                        <td>바이오인포매틱스</td>
+                        <td>LLM 파이프라인 설계</td>
+                        <td class="inkind">5,400만원</td>
+                    </tr>
+                    <tr>
+                        <td>조백환</td>
+                        <td>AI헬스케어학과</td>
+                        <td>딥러닝, 의료 AI</td>
+                        <td>GNN 모델 개발</td>
+                        <td class="inkind">5,400만원</td>
+                    </tr>
+                    <tr>
+                        <td>박대근</td>
+                        <td>의료정보학과</td>
+                        <td>지식그래프, 임상데이터</td>
+                        <td>온톨로지 설계</td>
+                        <td class="inkind">4,800만원</td>
+                    </tr>
+                    <tr>
+                        <td>정경인</td>
+                        <td>AI의료데이터학과</td>
+                        <td>약물역학, 건강정보학</td>
+                        <td>약물-질병 관계 검증</td>
+                        <td class="inkind">4,800만원</td>
+                    </tr>
+                    <tr>
+                        <td>정석률</td>
+                        <td>스포츠의과학과</td>
+                        <td>운동생리학</td>
+                        <td>운동 중재 DTx 설계</td>
+                        <td class="inkind">4,800만원</td>
+                    </tr>
+                    <tr>
+                        <td>김하나</td>
+                        <td>임상상담심리학과</td>
+                        <td>임상심리, CBT</td>
+                        <td>심리 중재 DTx 설계</td>
+                        <td class="inkind">4,800만원</td>
+                    </tr>
+                    <tr>
+                        <td>박윤미</td>
+                        <td>미술치료학과</td>
+                        <td>표현예술치료</td>
+                        <td>예술치료 DTx 설계</td>
+                        <td class="inkind">4,500만원</td>
+                    </tr>
+                    <tr>
+                        <td>장정헌</td>
+                        <td>의료PR미디어학과</td>
+                        <td>헬스커뮤니케이션</td>
+                        <td>DTx 커뮤니케이션</td>
+                        <td class="inkind">4,500만원</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- 요약 비교표 -->
+        <section id="comparison">
+            <h2>예산 비교 (v1 → v2)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>항목</th>
+                        <th>v1 (기존)</th>
+                        <th>v2 (현물 포함)</th>
+                        <th>변경 사항</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>정부지원연구개발비 (현금)</td>
+                        <td>8.25억원</td>
+                        <td>8.25억원</td>
+                        <td>변동 없음</td>
+                    </tr>
+                    <tr>
+                        <td>기관부담연구개발비 (현물)</td>
+                        <td>-</td>
+                        <td>5.5억원</td>
+                        <td style="color: #38a169;"><strong>+5.5억원 신규</strong></td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;- 교수 현물인건비</td>
+                        <td>-</td>
+                        <td>4.5억원</td>
+                        <td>9명 × 연간 1,667만원</td>
+                    </tr>
+                    <tr>
+                        <td>&nbsp;&nbsp;- 서버/LLM API</td>
+                        <td>-</td>
+                        <td>1억원</td>
+                        <td>기관 인프라 활용</td>
+                    </tr>
+                    <tr style="background: #fef3c7;">
+                        <td><strong>총 연구비</strong></td>
+                        <td><strong>8.25억원</strong></td>
+                        <td><strong>13.75억원</strong></td>
+                        <td style="color: #d97706;"><strong>+5.5억원 (67% 증가)</strong></td>
+                    </tr>
+                    <tr>
+                        <td>연구수당</td>
+                        <td>1.34억원</td>
+                        <td>0.9억원</td>
+                        <td>9명 × 1,000만원 확보</td>
+                    </tr>
+                    <tr>
+                        <td>1인당 연구수당</td>
+                        <td>약 1,489만원</td>
+                        <td><strong>1,000만원</strong></td>
+                        <td style="color: #38a169;">✓ 목표 달성</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- 푸터 -->
+        <footer style="text-align: center; padding: 40px 0; color: #718096; font-size: 0.9rem;">
+            <p>2026년도 치매의료기술연구개발사업 신규과제 연구개발계획서</p>
+            <p>차의과학대학교 | 연구책임자: 문지숙</p>
+            <p style="margin-top: 10px; font-size: 0.8rem;">v2.0 - 현물 포함 예산 버전 | 최종 수정: 2026.01.31</p>
+        </footer>
+    </div>
+</body>
+</html>
